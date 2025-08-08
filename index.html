@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos de Limpeza - Empresa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Produtos de Limpeza para Empresas</h1>
+        <p>Qualidade, preço justo e entrega rápida!</p>
+        <p>📞 Telefone: <strong>(XX) XXXXX-XXXX</strong> <!-- Troque pelo seu telefone --></p>
+    </header>
+
+    <nav>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="produtos">
+        <h2>Nossos Produtos</h2>
+        <div class="produtos-container">
+            <div class="produto">
+                <img src="https://images.unsplash.com/photo-1581579185169-9aa5df9e69cc?w=600" alt="Detergente Industrial" />
+                <h3>Detergente Industrial</h3>
+                <p>Limpeza pesada para uso profissional.</p>
+                <p class="preco">R$ 25,00</p>
+                <button onclick="comprar('Detergente Industrial')">Comprar</button>
+            </div>
+            <div class="produto">
+                <img src="https://images.unsplash.com/photo-1626771274677-0d6cd1a4d2cb?w=600" alt="Álcool 70%" />
+                <h3>Álcool 70%</h3>
+                <p>Desinfetante de uso geral.</p>
+                <p class="preco">R$ 15,00</p>
+                <button onclick="comprar('Álcool 70%')">Comprar</button>
+            </div>
+            <div class="produto">
+                <img src="https://images.unsplash.com/photo-1583947584028-8916f354de06?w=600" alt="Desinfetante Floral" />
+                <h3>Desinfetante Floral</h3>
+                <p>Fragrância agradável e limpeza eficiente.</p>
+                <p class="preco">R$ 18,00</p>
+                <button onclick="comprar('Desinfetante Floral')">Comprar</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre">
+        <h2>Sobre Nós</h2>
+        <p>Somos especialistas em fornecer produtos de limpeza para empresas, com atendimento rápido e preços competitivos. Entregamos em toda a região.</p>
+    </section>
+
+    <section id="contato">
+        <h2>Fale Conosco</h2>
+        <form id="form-contato">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Sua Empresa - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
